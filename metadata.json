@@ -1,0 +1,8 @@
+{
+  "name": "QUBIT: The Indian love",
+  "description": "An AI-powered platform tailored for India, leveraging advanced reasoning with Google Search and Maps grounding to explore Indian culture, news, landmarks, and real-time statistics.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone"
+  ]
+}
